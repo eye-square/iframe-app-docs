@@ -1,14 +1,14 @@
 <h1 align="center">
-  <img src="../images/logo.png" alt="in-context" width="75" height="75">
+  <img src="./images/logo.png" alt="in-context" width="75" height="75">
 </h1>
 
 # iframe app docs
 
 This guide will help you set up a local development environment for working with apps loaded as iframes in in-context.
 
-## Setting up a Local Server
+## setting up a local development environment
 
-You can use a simple HTTP server to serve your script files. For most cases, this is more than enough. If your script development requires more complex setups with multiple files and bundling, Vite is a good alternative. Here are two popular options:
+For most cases you can use a simple HTTP server to serve your script files. If you're developing an app or require more complex setups with multiple files and bundling, Vite is a good alternative.
 
 ### 1. http-server
 
@@ -31,7 +31,7 @@ Your script will then be accessible at `http://localhost:8080/your-script.js`.
 
 ### 2. Vite
 
-Vite is a fast, modern build tool that also includes a development server with hot module replacement.
+Vite is a fast, modern build tool that also includes a development server with hot module replacement, installation will vary based on your technology stack. Below is a basic setup for a vanilla JavaScript project.
 
 **Installation:**
 
@@ -44,7 +44,7 @@ npm install
 
 **Configuration:**
 
-Create a `vite.config.js` file in the root of your project (`my-incontext-script`) and add the following configuration to enable CORS and disable caching:
+To enable CORS and disable caching, you need to modify the Vite configuration, add the following to your `vite.config.js` file:
 
 ```javascript
 import { defineConfig } from 'vite';
@@ -58,10 +58,3 @@ export default defineConfig({
 	},
 });
 ```
-
-**Usage:**
-
-1. Replace the contents of `my-incontext-script/src/main.js` with your script code.
-2. Run `npm run dev`. This will start a development server, usually on port 3000.
-
-Your script will then be accessible at `http://localhost:3000/src/main.js`. Note that Vite often serves files from a `src` directory.
