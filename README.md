@@ -6,6 +6,14 @@
 
 This guide will help you set up a local development environment for working with apps loaded as iframes in in-context.
 
+## example app
+
+`index.html` showcases:
+
+- sending metrics.
+- ending a task.
+- receiving from the parent window.
+
 ## setting up a local development environment
 
 For most cases you can use a simple HTTP server to serve your script files. If you're developing an app or require more complex setups with multiple files and bundling, Vite is a good alternative.
@@ -29,7 +37,7 @@ npm install -g http-server
 
 Your script will then be accessible at `http://localhost:8080/your-script.js`.
 
-### 2. Vite
+### 2. vite
 
 Vite is a fast, modern build tool that also includes a development server with hot module replacement, installation will vary based on your technology stack. Below is a basic setup for a vanilla JavaScript project.
 
